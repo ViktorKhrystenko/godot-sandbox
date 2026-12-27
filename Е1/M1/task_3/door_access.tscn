@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://2748aageti0i"]
+
+[ext_resource type="Script" uid="uid://h1bxcdiwqe32" path="res://Е1/M1/task_3/door_access.gd" id="1_nc8j2"]
+
+[node name="DoorAccess" type="Node" unique_id=551346845]
+script = ExtResource("1_nc8j2")
