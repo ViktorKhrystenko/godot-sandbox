@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b1nk3ex5uxq2c"]
+
+[ext_resource type="Script" uid="uid://6lfgdovk0m7r" path="res://Е1/M2/task_1/loops_and_strings.gd" id="1_hr31o"]
+
+[node name="LoopsAndStrings" type="Node" unique_id=356643001]
+script = ExtResource("1_hr31o")
