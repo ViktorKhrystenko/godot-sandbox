@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://8ofrdhcsjx63"]
+
+[ext_resource type="Script" uid="uid://bqgfecbeskhv8" path="res://Е1/M2/task_2/wave_generator.gd" id="1_kwrba"]
+
+[node name="WaveGenerator" type="Node" unique_id=93855660]
+script = ExtResource("1_kwrba")
